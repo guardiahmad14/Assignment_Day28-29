@@ -1,0 +1,68 @@
+2025-11-22 22:55:18.240 [main] INFO  tests.BaseTest - Loaded config env: staging
+2025-11-22 22:55:24.636 [TestNG-PoolService-1] INFO  tests.LoginTest - Data-Driven Login Test with soft assertions
+2025-11-22 22:55:24.636 [TestNG-PoolService-4] INFO  tests.LoginTest - Data-Driven Login Test with soft assertions
+2025-11-22 22:55:24.636 [TestNG-PoolService-2] INFO  tests.LoginTest - Data-Driven Login Test with soft assertions
+2025-11-22 22:55:24.636 [TestNG-PoolService-3] INFO  tests.LoginTest - Data-Driven Login Test with soft assertions
+2025-11-22 22:55:24.636 [TestNG-PoolService-5] INFO  tests.LoginTest - Data-Driven Login Test with soft assertions
+2025-11-22 22:55:24.636 [TestNG-PoolService-2] INFO  tests.LoginTest - Username
+2025-11-22 22:55:24.636 [TestNG-PoolService-1] INFO  tests.LoginTest - Username
+2025-11-22 22:55:24.636 [TestNG-PoolService-3] INFO  tests.LoginTest - Username
+2025-11-22 22:55:24.637 [TestNG-PoolService-5] INFO  tests.LoginTest - Username
+2025-11-22 22:55:24.636 [TestNG-PoolService-4] INFO  tests.LoginTest - Username
+2025-11-22 22:55:24.637 [TestNG-PoolService-2] INFO  tests.LoginTest - Password
+2025-11-22 22:55:24.637 [TestNG-PoolService-1] INFO  tests.LoginTest - Password
+2025-11-22 22:55:24.637 [TestNG-PoolService-4] INFO  tests.LoginTest - Password
+2025-11-22 22:55:24.637 [TestNG-PoolService-5] INFO  tests.LoginTest - Password
+2025-11-22 22:55:24.637 [TestNG-PoolService-3] INFO  tests.LoginTest - Password
+2025-11-22 22:55:24.637 [TestNG-PoolService-2] INFO  tests.LoginTest - Expected Result
+2025-11-22 22:55:24.637 [TestNG-PoolService-3] INFO  tests.LoginTest - Expected Result
+2025-11-22 22:55:24.637 [TestNG-PoolService-5] INFO  tests.LoginTest - Expected Result
+2025-11-22 22:55:24.637 [TestNG-PoolService-4] INFO  tests.LoginTest - Expected Result
+2025-11-22 22:55:24.637 [TestNG-PoolService-1] INFO  tests.LoginTest - Expected Result
+2025-11-22 22:55:24.678 [TestNG-PoolService-1] INFO  org.example.Pages.LoginPage - Logging in with username: aga_ahmad
+2025-11-22 22:55:24.678 [TestNG-PoolService-2] INFO  org.example.Pages.LoginPage - Logging in with username: triguardi
+2025-11-22 22:55:24.678 [TestNG-PoolService-5] INFO  org.example.Pages.LoginPage - Logging in with username: error_user
+2025-11-22 22:55:24.679 [TestNG-PoolService-4] INFO  org.example.Pages.LoginPage - Logging in with username: locked_out_user
+2025-11-22 22:55:24.679 [TestNG-PoolService-3] INFO  org.example.Pages.LoginPage - Logging in with username: visual_user
+2025-11-22 22:55:24.868 [TestNG-PoolService-2] INFO  org.example.Pages.LoginPage - user success input username
+2025-11-22 22:55:24.872 [TestNG-PoolService-2] INFO  org.example.Pages.LoginPage - Logging in with password: secret_sauce
+2025-11-22 22:55:24.940 [TestNG-PoolService-4] INFO  org.example.Pages.LoginPage - user success input username
+2025-11-22 22:55:24.940 [TestNG-PoolService-4] INFO  org.example.Pages.LoginPage - Logging in with password: secret_sauce
+2025-11-22 22:55:25.025 [TestNG-PoolService-1] INFO  org.example.Pages.LoginPage - user success input username
+2025-11-22 22:55:25.026 [TestNG-PoolService-1] INFO  org.example.Pages.LoginPage - Logging in with password: secret_sauce
+2025-11-22 22:55:25.084 [TestNG-PoolService-5] INFO  org.example.Pages.LoginPage - user success input username
+2025-11-22 22:55:25.084 [TestNG-PoolService-5] INFO  org.example.Pages.LoginPage - Logging in with password: secret_sauce
+2025-11-22 22:55:25.148 [TestNG-PoolService-3] INFO  org.example.Pages.LoginPage - user success input username
+2025-11-22 22:55:25.149 [TestNG-PoolService-3] INFO  org.example.Pages.LoginPage - Logging in with password: secret_receipt
+2025-11-22 22:55:25.289 [TestNG-PoolService-2] INFO  org.example.Pages.LoginPage - user success input password
+2025-11-22 22:55:25.349 [TestNG-PoolService-4] INFO  org.example.Pages.LoginPage - user success input password
+2025-11-22 22:55:25.405 [TestNG-PoolService-1] INFO  org.example.Pages.LoginPage - user success input password
+2025-11-22 22:55:25.456 [TestNG-PoolService-5] INFO  org.example.Pages.LoginPage - user success input password
+2025-11-22 22:55:25.515 [TestNG-PoolService-3] INFO  org.example.Pages.LoginPage - user success input password
+2025-11-22 22:55:25.683 [TestNG-PoolService-2] INFO  org.example.Pages.LoginPage - user success click login button
+2025-11-22 22:55:25.690 [TestNG-PoolService-2] INFO  tests.LoginTest - Test Completed for user: 39 ===
+
+2025-11-22 22:55:25.765 [TestNG-PoolService-4] INFO  org.example.Pages.LoginPage - user success click login button
+2025-11-22 22:55:25.766 [TestNG-PoolService-4] INFO  tests.LoginTest - User Successful login
+2025-11-22 22:55:25.840 [TestNG-PoolService-1] INFO  org.example.Pages.LoginPage - user success click login button
+2025-11-22 22:55:25.840 [TestNG-PoolService-1] INFO  tests.LoginTest - Test Completed for user: 38 ===
+
+2025-11-22 22:55:25.923 [TestNG-PoolService-5] INFO  org.example.Pages.LoginPage - user success click login button
+2025-11-22 22:55:25.925 [TestNG-PoolService-5] INFO  tests.LoginTest - User Successful login
+2025-11-22 22:55:26.005 [TestNG-PoolService-3] INFO  org.example.Pages.LoginPage - user success click login button
+2025-11-22 22:55:26.005 [TestNG-PoolService-3] INFO  tests.LoginTest - Test Completed for user: 40 ===
+
+2025-11-22 22:55:27.799 [TestNG-PoolService-4] INFO  tests.LoginTest - Current URL: 41
+2025-11-22 22:55:27.842 [TestNG-PoolService-4] INFO  tests.LoginTest - Check URL that contains 'inventory'
+2025-11-22 22:55:27.845 [TestNG-PoolService-4] INFO  tests.LoginTest - User not in the login page anymore
+2025-11-22 22:55:27.868 [TestNG-PoolService-4] INFO  tests.LoginTest - Page title correct
+2025-11-22 22:55:27.870 [TestNG-PoolService-4] ERROR tests.LoginTest - Soft assertions failed
+2025-11-22 22:55:27.893 [TestNG-PoolService-4] ERROR tests.LoginTest - Current URL: https://www.saucedemo.com/
+2025-11-22 22:55:28.107 [TestNG-PoolService-5] INFO  tests.LoginTest - Current URL: 42
+2025-11-22 22:55:28.109 [TestNG-PoolService-5] INFO  tests.LoginTest - Check URL that contains 'inventory'
+2025-11-22 22:55:28.109 [TestNG-PoolService-5] INFO  tests.LoginTest - User not in the login page anymore
+2025-11-22 22:55:28.125 [TestNG-PoolService-5] INFO  tests.LoginTest - Page title correct
+2025-11-22 22:55:28.125 [TestNG-PoolService-5] ERROR tests.LoginTest - Soft assertions failed
+2025-11-22 22:55:28.264 [TestNG-PoolService-5] ERROR tests.LoginTest - Current URL: https://www.saucedemo.com/
+2025-11-22 22:55:28.604 [main] INFO  tests.BaseTest - Clearing session and cookies...
+2025-11-22 22:55:28.631 [main] INFO  tests.BaseTest - Session cleared successfully
